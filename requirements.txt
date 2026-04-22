@@ -1,0 +1,38 @@
+# Core UI and utils
+streamlit==1.26.0
+PyPDF2==3.0.1
+python-dotenv==1.2.1
+pytesseract==0.3.10
+Pillow==9.5.0
+pyttsx3==2.90
+
+# LangChain + RAG
+langchain==0.1.20
+langchain-core==0.1.52
+langchain-community==0.0.38
+langchain-text-splitters==0.0.2
+
+# FAISS + Embeddings
+faiss-cpu==1.8.0
+sentence-transformers==2.2.2
+transformers==4.41.2
+huggingface-hub==0.23.1
+
+# Google Gemini
+google-generativeai==0.8.5
+
+# Common utilities
+numpy==1.26.4
+pandas==2.2.3
+requests==2.32.3
+tqdm==4.66.4
+tenacity==8.5.0
+# Visualization and Graphs
+networkx==3.3
+pyvis==0.3.2
+
+# Keyword extraction
+keybert==0.8.3
+
+# For data visualization inside Streamlit
+plotly==5.24.1
